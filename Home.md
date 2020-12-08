@@ -3,16 +3,10 @@ Welcome to the mini documentation wiki!
 ##### For now i assume u have device, vendor  and kernel tree setted up
 * Here u will see what kek addons u can add to lineage_codename.mk
 ##### Addons
-Name               | ~size  | Line to add
-------------------:|:------:|:----------------------------------------------------------------------
-minimal            | ~17MB  | $(call inherit-product, vendor/lineage/config/minimal_kekhunter.mk)
-kekhunter          | -      | $(call inherit-product, vendor/lineage/config/kekhunter.mk)
-kek chroot         | ~1.2GB | $(call inherit-product, vendor/lineage/config/kekch.mk)
-full-kek           | -      | $(call inherit-product, vendor/lineage/config/full_kekhunter.mk)
-
-* minimal: 
-* kekhunter: 
-* kek chroot: 
-* full-kek: 
+Name               | ~size  | Line to add                                                            | Additional info
+------------------:|:------:|:----------------------------------------------------------------------:|:-------
+minimal            | ~17MB  | $(call inherit-product, vendor/lineage/config/minimal_kek.mk)     | Includes only nhapps (main and term) with binaries in bin and xbin
+kekhunter          | -      | $(call inherit-product, vendor/lineage/config/kekhunter.mk)             | Kek with nhapps + some handy apps + binaries in bin and xbin
+default chroot     | ~500mb | $(call inherit-product, vendor/lineage/config/kekch.mk)                 | Minimal chroot (original)
 
 ### This wiki is work in progress for kek-18.0
